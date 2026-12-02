@@ -4,7 +4,7 @@
 extern uint32_t _sdata, _edata, _sbss, _ebss, _sidata;
 extern uint32_t _estack;
 
-int main(void);          // твой main из blink.c
+int main(void);
 
 // Обработчик сброса: выполняется самым первым при включении/reset
 void Reset_Handler(void) {
